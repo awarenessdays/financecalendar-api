@@ -55,7 +55,7 @@ Calendar categories: Paid categories include central bank speeches, exchange hol
 
 Consensus across 10 economies: Consensus coverage maps 60 measures across the US, UK, euro area, Germany, Canada, Australia, New Zealand, Japan, Switzerland and China. A figure typically appears in the week before a release and is frozen at release time.
 
-Consensus, previous and result: Schedule rows mark figures available on paid plans. The headline consensus, previous figure and result for 15 US releases, with a year of history, and the headline consensus for releases in the UK, euro area, Germany, Canada and Australia.
+Consensus, previous and result: Schedule rows mark figures available on paid plans. Consensus, previous figures and results for major releases across 10 economies, with a year of history for US headline releases.
 
 Release history: Retained release records and curated datasets vary by series; see coverage for their date ranges.
 
@@ -330,7 +330,7 @@ routes through REST, Python, the CLI or local MCP.
 
 Release forecast coverage maps 60 headline measures across the US, UK, euro area, Germany, Canada, Australia, New Zealand, Japan, Switzerland and China: inflation, jobs, GDP, retail sales, business surveys and central bank rate decisions, with separate forecasts for headline and core measures. A forecast appears when a matched pre-release market value is available. Each is a Finance Calendar blend of market forecasts, frozen at release time, with its `as_of` time and `source_families` count. See the [coverage guide](https://www.financecalendar.com/api/coverage/#release-forecasts).
 
-Consensus coverage spans **15 selected US headline release series**: US headline CPI, nonfarm payrolls, PPI, retail sales, PCE, ISM Manufacturing, industrial production, Conference Board Consumer Confidence, JOLTS, ADP employment, ISM Services PMI, goods-and-services Trade Balance, core CPI, core PPI and University of Michigan consumer sentiment. Actual and prior values combine validated official observations with recorded release figures; validated official values retain precedence. Compare values with their metric, reference period, unit and source evidence. The existing `/calendar`, `/history` and series endpoints return the expanded records without new request paths.
+Consensus covers **60 headline measures across 10 economies**, including US headline CPI, nonfarm payrolls, PPI, retail sales, PCE, ISM Manufacturing, industrial production, Conference Board Consumer Confidence, JOLTS, ADP employment, ISM Services PMI, goods-and-services Trade Balance, core CPI, core PPI and University of Michigan consumer sentiment. Actual and prior values combine validated official observations with recorded release figures; validated official values retain precedence. Compare values with their metric, reference period, unit and source evidence. The existing `/calendar`, `/history` and series endpoints return the expanded records without new request paths.
 
 Check the [current coverage and source evidence](https://www.financecalendar.com/api/coverage/) or authenticated `/quality` report for recorded availability. Preserve `null` when a value has no recorded evidence. BLS payroll values are already in jobs, while `source_value` retains thousands of jobs and the exact conversion factor. Publisher-reported revisions, engine-observed revisions and original first prints are distinct. See the [complete reference](https://www.financecalendar.com/api/reference/) for document manifests and occurrence bindings.
 
