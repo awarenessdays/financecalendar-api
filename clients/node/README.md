@@ -1,6 +1,6 @@
 # financecalendar-mcp
 
-Bring economic-release dates, consensus and published results into AI assistants and terminal workflows. Paid plans support consensus for 60 mapped measures across 10 economies. Available values appear in each event’s `forecasts` field, refreshed through the day and labelled with their update time and source count. Coverage varies by release; see the [financecalendar.com API](https://www.financecalendar.com/api/) coverage page for the measures. **15 selected US headline release series** also carry source-linked actual/prior values. The same API also supplies central bank decisions and exchange holidays. Use each record’s metric, reference period and source evidence when comparing expectations with results.
+Bring economic-release dates, consensus and published results into AI assistants and terminal workflows. Paid plans support consensus for 60 mapped measures across 10 economies. Available values appear in each event’s `forecasts` field, refreshed through the day and labelled with their update time and source count. Coverage varies by release; see the [financecalendar.com API](https://www.financecalendar.com/api/) coverage page for the measures. **Major releases across 10 economies** also carry actual and previous values. The same API also supplies central bank decisions and exchange holidays. Use each record’s metric, reference period and source evidence when comparing expectations with results.
 
 One package, two binaries:
 
