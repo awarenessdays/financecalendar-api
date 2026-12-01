@@ -17,7 +17,7 @@ The [public economic calendar is free to browse](https://www.financecalendar.com
 
 Prices include applicable tax. Paid plans renew at the selected interval until cancelled; access continues to the end of the paid period. Existing contracts and effective account allowances are preserved. [Compare current plans](https://www.financecalendar.com/pricing/) or [choose Starter](https://www.financecalendar.com/account/?plan=starter&billing_interval=year). Creating an account does not charge you.
 
-Starter, Build and Scale can power customer-facing websites and apps, including paid products, within plan limits and applicable source terms. Free Developer also permits personal or customer-facing projects within its limited schedule scope; its data and capacity limits define the upgrade path.
+Build and Scale can power customer-facing sites, apps and services, including paid products, within plan limits and subject to attribution and applicable source terms. Free Developer and Starter cover personal use, internal tools and private development. Impact ratings and the impact filter are included on every plan, Free Developer included.
 
 ### What each plan includes
 
@@ -30,6 +30,7 @@ Starter, Build and Scale can power customer-facing websites and apps, including 
 | Calendar records / response | Up to 20; No pagination | Up to 500; With pagination | Up to 500; With pagination | Up to 500; With pagination |
 | Release schedules | Today through +6; UTC | Full calendar | Full calendar | Full calendar |
 | Calendar categories | Economic releases; and central banks | All categories | All categories | All categories |
+| Impact ratings and impact filter | Yes | Yes | Yes | Yes |
 | Consensus across 10 economies | No | Yes | Yes | Yes |
 | Consensus, previous and result | No | Yes | Yes | Yes |
 | Release history | No | Yes | Yes | Yes |
@@ -52,6 +53,8 @@ Calendar records / response: Record limits and pagination apply to calendar list
 Release schedules: Dates, times and status. Paid date ranges follow the current snapshot coverage.
 
 Calendar categories: Paid categories include central bank speeches, exchange holidays and market status.
+
+Impact ratings and impact filter: High, medium and low impact on every release, with the impact filter, on every plan including Free Developer.
 
 Consensus across 10 economies: Consensus coverage maps 60 measures across the US, UK, euro area, Germany, Canada, Australia, New Zealand, Japan, Switzerland and China. A figure typically appears in the week before a release and is frozen at release time.
 
