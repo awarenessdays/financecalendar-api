@@ -10609,7 +10609,7 @@
       "release_event_history": {
         "endpoint": "/history?series={code}",
         "basis": "elapsed_release_records_in_current_snapshot",
-        "record_count": 2980,
+        "record_count": 2982,
         "release_dates": {
           "from": "2025-12-01",
           "to": "2026-12-01"
@@ -16692,12 +16692,12 @@
           "id": "schedule",
           "group": "data",
           "feature": "Release schedules",
-          "note": "Dates, times and status. Paid date ranges follow the current snapshot coverage.",
+          "note": "Dates, times and status. Paid requests cover up to 92 days each; make several requests for longer ranges.",
           "values": {
             "free_developer": "Today through +6; UTC",
-            "starter": "Full calendar",
-            "build": "Full calendar",
-            "scale": "Full calendar"
+            "starter": "Full calendar; Up to 92 days per request",
+            "build": "Full calendar; Up to 92 days per request",
+            "scale": "Full calendar; Up to 92 days per request"
           },
           "cells": {
             "free_developer": {
@@ -16707,17 +16707,17 @@
             },
             "starter": {
               "label": "Full calendar",
-              "detail": "",
+              "detail": "Up to 92 days per request",
               "included": null
             },
             "build": {
               "label": "Full calendar",
-              "detail": "",
+              "detail": "Up to 92 days per request",
               "included": null
             },
             "scale": {
               "label": "Full calendar",
-              "detail": "",
+              "detail": "Up to 92 days per request",
               "included": null
             }
           }
@@ -16787,6 +16787,40 @@
               "label": "Yes",
               "detail": "",
               "included": true
+            }
+          }
+        },
+        {
+          "id": "filters",
+          "group": "data",
+          "feature": "Filters",
+          "note": "Paid plans filter by country, by currency across 15 currencies, or by pair such as EURUSD or XAUUSD, each combined with impact.",
+          "values": {
+            "free_developer": "Country and impact; Up to 3 countries",
+            "starter": "Country, currency, pair and impact; 15 currencies and gold",
+            "build": "Country, currency, pair and impact; 15 currencies and gold",
+            "scale": "Country, currency, pair and impact; 15 currencies and gold"
+          },
+          "cells": {
+            "free_developer": {
+              "label": "Country and impact",
+              "detail": "Up to 3 countries",
+              "included": null
+            },
+            "starter": {
+              "label": "Country, currency, pair and impact",
+              "detail": "15 currencies and gold",
+              "included": null
+            },
+            "build": {
+              "label": "Country, currency, pair and impact",
+              "detail": "15 currencies and gold",
+              "included": null
+            },
+            "scale": {
+              "label": "Country, currency, pair and impact",
+              "detail": "15 currencies and gold",
+              "included": null
             }
           }
         },

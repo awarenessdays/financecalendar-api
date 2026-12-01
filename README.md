@@ -28,9 +28,10 @@ Build and Scale can power customer-facing sites, apps and services, including pa
 | Requests / UTC day | 10 | 250 | 100,000 | 1,000,000 |
 | Requests / UTC month | 100 | 5,000 | No monthly cap | No monthly cap |
 | Calendar records / response | Up to 20; No pagination | Up to 500; With pagination | Up to 500; With pagination | Up to 500; With pagination |
-| Release schedules | Today through +6; UTC | Full calendar | Full calendar | Full calendar |
+| Release schedules | Today through +6; UTC | Full calendar; Up to 92 days per request | Full calendar; Up to 92 days per request | Full calendar; Up to 92 days per request |
 | Calendar categories | Economic releases; and central banks | All categories | All categories | All categories |
 | Impact ratings and impact filter | Yes | Yes | Yes | Yes |
+| Filters | Country and impact; Up to 3 countries | Country, currency, pair and impact; 15 currencies and gold | Country, currency, pair and impact; 15 currencies and gold | Country, currency, pair and impact; 15 currencies and gold |
 | Consensus across 10 economies | No | Yes | Yes | Yes |
 | Consensus, previous and result | No | Yes | Yes | Yes |
 | Release history | No | Yes | Yes | Yes |
@@ -50,11 +51,13 @@ Requests / UTC month: Free Developer counts successful schedule JSON responses. 
 
 Calendar records / response: Record limits and pagination apply to calendar list responses; other routes use their documented limits.
 
-Release schedules: Dates, times and status. Paid date ranges follow the current snapshot coverage.
+Release schedules: Dates, times and status. Paid requests cover up to 92 days each; make several requests for longer ranges.
 
 Calendar categories: Paid categories include central bank speeches, exchange holidays and market status.
 
 Impact ratings and impact filter: High, medium and low impact on every release, with the impact filter, on every plan including Free Developer.
+
+Filters: Paid plans filter by country, by currency across 15 currencies, or by pair such as EURUSD or XAUUSD, each combined with impact.
 
 Consensus across 10 economies: Consensus coverage maps 60 measures across the US, UK, euro area, Germany, Canada, Australia, New Zealand, Japan, Switzerland and China. A figure typically appears in the week before a release and is frozen at release time.
 
