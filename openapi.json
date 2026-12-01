@@ -4,7 +4,7 @@
     "title": "Finance Calendar API",
     "version": "2.0.0",
     "summary": "Economic releases, central bank decisions and exchange holidays as JSON, CSV and ICS.",
-    "description": "Starter, Build and Scale include release forecasts for 60 headline measures across 10 economies, provider consensus across 12 selected US headline series, and source-backed actual and prior values where recorded, including official observations on supported non-US series such as UK CPI, monthly GDP and retail sales. Availability and reporting periods follow the evidence for each release. The new official archive includes 1 year with Starter, 10 years with Build and all available history with Scale. Available dates vary by measure. These archive limits are separate from existing release history and curated datasets. Browse the public economic calendar free. Connect apps and AI tools with paid API access. Commercial fields in this repository copy describe plan structure. Fetch the live offer at https://www.financecalendar.com/wp-json/fc/v1/product-offer for the current Starter charge, or see https://www.financecalendar.com/pricing/ for plan details. Starter is billed monthly or annually and includes 250 requests per UTC day and 5,000 per UTC calendar month. Build is US$9.99/month or US$95.90/year, with 100,000 requests per UTC day. Scale is US$29.00/month or US$278.40/year, with 1,000,000 requests per UTC day and the complete current dataset download. Free Developer provides 100 successful schedule JSON responses per UTC calendar month, up to 10 per UTC day, with one key issued after approval of your request (allow up to 168 hours for review). Use /calendar and /today for economic-release and central-bank schedules from UTC today through today+6, with country/impact filters, bounded date narrowing and up to 20 records per response. The allowance renews monthly; no card, fixed expiry or automatic paid subscription. Figures, history, wider dates/routes, CSV/ICS, hosted MCP, Data explorer and webhooks require a paid plan. Personal and customer-facing projects are allowed within these limits and applicable source terms. Annual prices are charged upfront. Paid plans renew at their selected interval until cancelled; applicable tax is included. Linked keys share one account allowance. Inspect the publisher-selected /sample without a key. Programmatic data requires an API key and the entitlement for the requested scope. Retain field-level source evidence and rights. Finance Calendar is operated by Awareness Days Ltd, the company behind AwarenessDays.com. The company was incorporated on 20 December 2017 (UK company 11118824). The Finance Calendar API launched on 31 August 2026, as recorded in its changelog. Company incorporation, API launch and individual documentation publication dates describe different things. Explore long-run official economic observations alongside recorded release dates. The new official archive includes 1 year with Starter, 10 years with Build and all available history with Scale. Available dates vary by measure. These archive limits are separate from existing release history and curated datasets. The independent archive contains 5,074 observations across 21 exact measures, with recorded reference periods from 2006-01-01 to 2026-10-31. Use GET /history/observations and check each measure's dates, units and source evidence within your plan's history window. GET /history/releases provides 402 metric-to-release links; multiple measures can link to the same publication. GET /history/coverage lists the stored range and the range accessible to your plan for each measure. Reference periods and publication dates are separate; ranges vary by measure and do not establish uninterrupted coverage. The dataset for US CPI includes 78 curated records with reference periods from 2020-01 to 2026-07 in the dataset field of GET /series/us-cpi. The dataset for FOMC decisions includes 54 curated records with decision dates from 2020-01-29 to 2026-07-29 in the dataset field of GET /series/fomc. These curated datasets are separate from /history. GET /history returns elapsed release records retained in the current snapshot; dates and populated figures vary by series. GET /observations exposes recorded numerical evidence with its own reference periods. Captured-edition and as-of reads use accepted recorded evidence; the current-vintage observation backfill does not establish original first prints or a complete point-in-time archive. Free Developer supplies upcoming schedules; history requires paid access. Separately, GET /history/editions contains 137,914 numerical source-edition records across 14 source/metric bindings, including 1,600 values qualified as verified initial figures. Inspect each row’s stage, initial-value status and correction status; later estimates and international source vintages are not all initial releases. GET /history/forecasts contains 3,978 published survey-aggregate forecast records across 56 source/measure/aggregation/horizon bindings. This binding count is not a count of economic indicators. Survey targets are distinct from event-matched market consensus; no survey aggregate fills an event consensus field. GET /history/vintage-coverage reports measured edition, forecast and clock scope. Edition access checks both publication date and measured reference-period start; forecast access uses the issue-period-start ordering index, which is not a publication timestamp. as_of uses Finance Calendar’s evidence-commit receipt. Strict available_before reads include only qualified exact public-availability clocks and exclude unknown clocks; the archive does not claim complete market point-in-time reconstruction. Original ECB data are freely available from the ECB. Your subscription covers Finance Calendar’s API and tools.",
+    "description": "Starter, Build and Scale include release forecasts for 60 headline measures across 10 economies, provider consensus across 12 selected US headline series, and source-backed actual and prior values where recorded, including official observations on supported non-US series such as UK CPI, monthly GDP and retail sales. Availability and reporting periods follow the evidence for each release. The new official archive includes 1 year with Starter, 10 years with Build and all available history with Scale. Available dates vary by measure. These archive limits are separate from existing release history and curated datasets. Browse the public economic calendar free. Connect apps and AI tools with paid API access. Commercial fields in this repository copy describe plan structure. Fetch the live offer at https://www.financecalendar.com/wp-json/fc/v1/product-offer for the current Starter charge, or see https://www.financecalendar.com/pricing/ for plan details. Starter is billed monthly or annually and includes 250 requests per UTC day and 5,000 per UTC calendar month. Build is US$9.99/month or US$95.90/year, with 100,000 requests per UTC day. Scale is US$29.00/month or US$278.40/year, with 1,000,000 requests per UTC day and the complete current dataset download. Free Developer provides 100 successful schedule JSON responses per UTC calendar month, up to 10 per UTC day, with one key issued after approval of your request (allow up to 7 days for review). Use /calendar and /today for economic-release and central-bank schedules from UTC today through today+6, with country/impact filters, bounded date narrowing and up to 20 records per response. The allowance renews monthly; no card, fixed expiry or automatic paid subscription. Figures, history, wider dates/routes, CSV/ICS, hosted MCP, Data explorer and webhooks require a paid plan. Choose Build or Scale to show Finance Calendar data to users of your app, website or service. Free Developer and Starter cover personal use, internal tools and private development. Existing grants continue under their agreed terms. Annual prices are charged upfront. Paid plans renew at their selected interval until cancelled; applicable tax is included. Linked keys share one account allowance. Inspect the publisher-selected /sample without a key. Programmatic data requires an API key and the entitlement for the requested scope. Retain field-level source evidence and rights. Finance Calendar is operated by Awareness Days Ltd, the company behind AwarenessDays.com. The company was incorporated on 20 December 2017 (UK company 11118824). The Finance Calendar API launched on 31 August 2026, as recorded in its changelog. Company incorporation, API launch and individual documentation publication dates describe different things. Explore long-run official economic observations alongside recorded release dates. The new official archive includes 1 year with Starter, 10 years with Build and all available history with Scale. Available dates vary by measure. These archive limits are separate from existing release history and curated datasets. The independent archive contains 5,074 observations across 21 exact measures, with recorded reference periods from 2006-01-01 to 2026-10-31. Use GET /history/observations and check each measure's dates, units and source evidence within your plan's history window. GET /history/releases provides 402 metric-to-release links; multiple measures can link to the same publication. GET /history/coverage lists the stored range and the range accessible to your plan for each measure. Reference periods and publication dates are separate; ranges vary by measure and do not establish uninterrupted coverage. The dataset for US CPI includes 78 curated records with reference periods from 2020-01 to 2026-07 in the dataset field of GET /series/us-cpi. The dataset for FOMC decisions includes 54 curated records with decision dates from 2020-01-29 to 2026-07-29 in the dataset field of GET /series/fomc. These curated datasets are separate from /history. GET /history returns elapsed release records retained in the current snapshot; dates and populated figures vary by series. GET /observations exposes recorded numerical evidence with its own reference periods. Captured-edition and as-of reads use accepted recorded evidence; the current-vintage observation backfill does not establish original first prints or a complete point-in-time archive. Free Developer supplies upcoming schedules; history requires paid access. Separately, GET /history/editions contains 137,914 numerical source-edition records across 14 source/metric bindings, including 1,600 values qualified as verified initial figures. Inspect each row’s stage, initial-value status and correction status; later estimates and international source vintages are not all initial releases. GET /history/forecasts contains 3,978 published survey-aggregate forecast records across 56 source/measure/aggregation/horizon bindings. This binding count is not a count of economic indicators. Survey targets are distinct from event-matched market consensus; no survey aggregate fills an event consensus field. GET /history/vintage-coverage reports measured edition, forecast and clock scope. Edition access checks both publication date and measured reference-period start; forecast access uses the issue-period-start ordering index, which is not a publication timestamp. as_of uses Finance Calendar’s evidence-commit receipt. Strict available_before reads include only qualified exact public-availability clocks and exclude unknown clocks; the archive does not claim complete market point-in-time reconstruction. Original ECB data are freely available from the ECB. Your subscription covers Finance Calendar’s API and tools.",
     "termsOfService": "https://www.financecalendar.com/api/terms/",
     "contact": {
       "url": "https://www.financecalendar.com/about/"
@@ -365,7 +365,7 @@
             "ApiKeyQuery": []
           }
         ],
-        "description": "Free Developer: schedule-only JSON, UTC today through today+6 (today only on /today), country/impact filters and bounded date narrowing, maximum 20 records without pagination. Numerical fields are omitted, not source-missing nulls. Free Developer provides 100 successful schedule JSON responses per UTC calendar month, up to 10 per UTC day, with one key issued after approval of your request (allow up to 168 hours for review). Use /calendar and /today for economic-release and central-bank schedules from UTC today through today+6, with country/impact filters, bounded date narrowing and up to 20 records per response. The allowance renews monthly; no card, fixed expiry or automatic paid subscription. Figures, history, wider dates/routes, CSV/ICS, hosted MCP, Data explorer and webhooks require a paid plan. Personal and customer-facing projects are allowed within these limits and applicable source terms. Starter adds recorded figures, history, wider dates and paid integration tools. Keep your existing active API key linked to the same verified account when paid access is confirmed. Free Developer and paid access use different JSON response schemas: Free returns compact schedules and omits numerical fields; paid access adds richer event fields and endpoint-specific responses. Use the documented paid response model when adding these features, including the different /today envelope. Existing enrolled trials only; new trial enrollment is closed. Retained trial grant: an already enrolled verified-email trial key can request up to ten selected economic/policy events as JSON within the previous seven UTC days through the next two days, with 25 successful data requests total and 48 hours from first use. Trial responses include a trial object; paid access retains the normal route behaviour.",
+        "description": "Free Developer: schedule-only JSON, UTC today through today+6 (today only on /today), country/impact filters and bounded date narrowing, maximum 20 records without pagination. Numerical fields are omitted, not source-missing nulls. Free Developer provides 100 successful schedule JSON responses per UTC calendar month, up to 10 per UTC day, with one key issued after approval of your request (allow up to 7 days for review). Use /calendar and /today for economic-release and central-bank schedules from UTC today through today+6, with country/impact filters, bounded date narrowing and up to 20 records per response. The allowance renews monthly; no card, fixed expiry or automatic paid subscription. Figures, history, wider dates/routes, CSV/ICS, hosted MCP, Data explorer and webhooks require a paid plan. Choose Build or Scale to show Finance Calendar data to users of your app, website or service. Free Developer and Starter cover personal use, internal tools and private development. Existing grants continue under their agreed terms. Starter adds recorded figures, history, wider dates and paid integration tools. Keep your existing active API key linked to the same verified account when paid access is confirmed. Free Developer and paid access use different JSON response schemas: Free returns compact schedules and omits numerical fields; paid access adds richer event fields and endpoint-specific responses. Use the documented paid response model when adding these features, including the different /today envelope. Existing enrolled trials only; new trial enrollment is closed. Retained trial grant: an already enrolled verified-email trial key can request up to ten selected economic/policy events as JSON within the previous seven UTC days through the next two days, with 25 successful data requests total and 48 hours from first use. Trial responses include a trial object; paid access retains the normal route behaviour.",
         "x-free-developer": {
           "available": true,
           "schema": {
@@ -616,7 +616,7 @@
             "ApiKeyQuery": []
           }
         ],
-        "description": "Free Developer: schedule-only JSON, UTC today through today+6 (today only on /today), country/impact filters and bounded date narrowing, maximum 20 records without pagination. Numerical fields are omitted, not source-missing nulls. Free Developer provides 100 successful schedule JSON responses per UTC calendar month, up to 10 per UTC day, with one key issued after approval of your request (allow up to 168 hours for review). Use /calendar and /today for economic-release and central-bank schedules from UTC today through today+6, with country/impact filters, bounded date narrowing and up to 20 records per response. The allowance renews monthly; no card, fixed expiry or automatic paid subscription. Figures, history, wider dates/routes, CSV/ICS, hosted MCP, Data explorer and webhooks require a paid plan. Personal and customer-facing projects are allowed within these limits and applicable source terms. Starter adds recorded figures, history, wider dates and paid integration tools. Keep your existing active API key linked to the same verified account when paid access is confirmed. Free Developer and paid access use different JSON response schemas: Free returns compact schedules and omits numerical fields; paid access adds richer event fields and endpoint-specific responses. Use the documented paid response model when adding these features, including the different /today envelope. Existing enrolled trials only; new trial enrollment is closed. Retained trial grant: an already enrolled verified-email trial key can request up to ten selected economic/policy events as JSON within the previous seven UTC days through the next two days, with 25 successful data requests total and 48 hours from first use. Trial responses include a trial object; paid access retains the normal route behaviour.",
+        "description": "Free Developer: schedule-only JSON, UTC today through today+6 (today only on /today), country/impact filters and bounded date narrowing, maximum 20 records without pagination. Numerical fields are omitted, not source-missing nulls. Free Developer provides 100 successful schedule JSON responses per UTC calendar month, up to 10 per UTC day, with one key issued after approval of your request (allow up to 7 days for review). Use /calendar and /today for economic-release and central-bank schedules from UTC today through today+6, with country/impact filters, bounded date narrowing and up to 20 records per response. The allowance renews monthly; no card, fixed expiry or automatic paid subscription. Figures, history, wider dates/routes, CSV/ICS, hosted MCP, Data explorer and webhooks require a paid plan. Choose Build or Scale to show Finance Calendar data to users of your app, website or service. Free Developer and Starter cover personal use, internal tools and private development. Existing grants continue under their agreed terms. Starter adds recorded figures, history, wider dates and paid integration tools. Keep your existing active API key linked to the same verified account when paid access is confirmed. Free Developer and paid access use different JSON response schemas: Free returns compact schedules and omits numerical fields; paid access adds richer event fields and endpoint-specific responses. Use the documented paid response model when adding these features, including the different /today envelope. Existing enrolled trials only; new trial enrollment is closed. Retained trial grant: an already enrolled verified-email trial key can request up to ten selected economic/policy events as JSON within the previous seven UTC days through the next two days, with 25 successful data requests total and 48 hours from first use. Trial responses include a trial object; paid access retains the normal route behaviour.",
         "x-free-developer": {
           "available": true,
           "schema": {
@@ -10437,8 +10437,8 @@
       "active_key_limit": 1,
       "quota_basis": "successful_json_responses",
       "window": {
-        "from": "2026-11-15",
-        "to": "2026-11-21",
+        "from": "2026-12-01",
+        "to": "2026-12-07",
         "timezone": "UTC"
       },
       "allowed_routes": [
@@ -10455,7 +10455,14 @@
       "card_required": false,
       "automatic_charge": false,
       "review_required": true,
-      "review_hours": 168
+      "review_hours": 168,
+      "licence": {
+        "version": "2026-11-23",
+        "effective_at": "2026-11-23T17:26:21+00:00",
+        "customer_facing_production": false,
+        "terms_url": "https://www.financecalendar.com/api/terms/#api-use-2026-11-23",
+        "earlier_grants_preserved": true
+      }
     },
     "plans": {
       "starter": {
@@ -10474,6 +10481,13 @@
           "lookback_years": 1,
           "range_basis": "rolling_UTC_calendar_years",
           "unlimited": false
+        },
+        "licence": {
+          "version": "2026-11-23",
+          "effective_at": "2026-11-23T17:26:21+00:00",
+          "customer_facing_production": false,
+          "terms_url": "https://www.financecalendar.com/api/terms/#api-use-2026-11-23",
+          "earlier_grants_preserved": true
         }
       },
       "build": {
@@ -10504,6 +10518,13 @@
           "lookback_years": 10,
           "range_basis": "rolling_UTC_calendar_years",
           "unlimited": false
+        },
+        "licence": {
+          "version": "2026-11-23",
+          "effective_at": "2026-11-23T17:26:21+00:00",
+          "customer_facing_production": true,
+          "terms_url": "https://www.financecalendar.com/api/terms/#api-use-2026-11-23",
+          "earlier_grants_preserved": true
         }
       },
       "scale": {
@@ -10534,6 +10555,13 @@
           "lookback_years": null,
           "range_basis": "rolling_UTC_calendar_years",
           "unlimited": true
+        },
+        "licence": {
+          "version": "2026-11-23",
+          "effective_at": "2026-11-23T17:26:21+00:00",
+          "customer_facing_production": true,
+          "terms_url": "https://www.financecalendar.com/api/terms/#api-use-2026-11-23",
+          "earlier_grants_preserved": true
         }
       }
     },
@@ -10568,11 +10596,7 @@
         "name": "Awareness Days Ltd",
         "company_number": "11118824",
         "incorporated_on": "2017-12-20",
-        "registry_url": "https://find-and-update.company-information.service.gov.uk/company/11118824",
-        "related_publisher": {
-          "name": "AwarenessDays.com",
-          "url": "https://www.awarenessdays.com/"
-        }
+        "registry_url": "https://find-and-update.company-information.service.gov.uk/company/11118824"
       },
       "api": {
         "launched_on": "2026-08-31",
@@ -10581,18 +10605,18 @@
     },
     "history_coverage": {
       "available": true,
-      "snapshot_generated_at": "2026-11-15T10:42:13+00:00",
+      "snapshot_generated_at": "2026-12-01T03:05:12.339934Z",
       "release_event_history": {
         "endpoint": "/history?series={code}",
         "basis": "elapsed_release_records_in_current_snapshot",
-        "record_count": 2918,
+        "record_count": 2980,
         "release_dates": {
-          "from": "2025-11-01",
-          "to": "2026-11-14"
+          "from": "2025-12-01",
+          "to": "2026-12-01"
         },
         "declared_snapshot_window": {
-          "from": "2025-11-15",
-          "to": "2027-12-20"
+          "from": "2025-12-01",
+          "to": "2028-01-05"
         },
         "fixed_retention_guarantee": false
       },
@@ -10633,7 +10657,7 @@
       "numerical_observations": {
         "endpoint": "/observations",
         "available": true,
-        "series_count": 18,
+        "series_count": 24,
         "varies_by_series_metric_and_source": true
       },
       "captured_editions": {
@@ -10644,10 +10668,10 @@
       },
       "official_archive": {
         "available": true,
-        "archive_revision": 403,
+        "archive_revision": 601,
         "observations": {
           "endpoint": "/history/observations",
-          "record_count": 5074,
+          "record_count": 5082,
           "metric_count": 21,
           "reference_periods": {
             "from": "2006-01-01",
@@ -10685,11 +10709,11 @@
                 "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
                 "attribution": "Source: Statistics Canada. Reproduced and distributed on an as is basis with the permission of Statistics Canada; adaptations by Finance Calendar are identified separately."
               },
-              "record_count": 115,
-              "distinct_period_count": 115,
-              "populated_values": 115,
+              "record_count": 116,
+              "distinct_period_count": 116,
+              "populated_values": 116,
               "first_period": "2017-02-01",
-              "last_period": "2026-08-31",
+              "last_period": "2026-09-30",
               "first_release": null,
               "last_release": null,
               "gaps": null,
@@ -10727,11 +10751,11 @@
                 "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
                 "attribution": "Source: Statistics Canada. Reproduced and distributed on an as is basis with the permission of Statistics Canada; adaptations by Finance Calendar are identified separately."
               },
-              "record_count": 249,
-              "distinct_period_count": 249,
-              "populated_values": 249,
+              "record_count": 250,
+              "distinct_period_count": 250,
+              "populated_values": 250,
               "first_period": "2006-01-01",
-              "last_period": "2026-09-30",
+              "last_period": "2026-10-31",
               "first_release": null,
               "last_release": null,
               "gaps": null,
@@ -10811,11 +10835,11 @@
                 "url": "https://creativecommons.org/licenses/by/4.0/",
                 "attribution": "Source: Australian Bureau of Statistics. Licensed under CC BY 4.0. Changes by Finance Calendar are identified separately."
               },
-              "record_count": 249,
-              "distinct_period_count": 249,
-              "populated_values": 249,
+              "record_count": 250,
+              "distinct_period_count": 250,
+              "populated_values": 250,
               "first_period": "2006-01-01",
-              "last_period": "2026-09-30",
+              "last_period": "2026-10-31",
               "first_release": null,
               "last_release": null,
               "gaps": null,
@@ -10832,11 +10856,11 @@
                 "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
                 "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v3.0."
               },
-              "record_count": 249,
-              "distinct_period_count": 249,
-              "populated_values": 249,
+              "record_count": 250,
+              "distinct_period_count": 250,
+              "populated_values": 250,
               "first_period": "2006-01-01",
-              "last_period": "2026-09-30",
+              "last_period": "2026-10-31",
               "first_release": null,
               "last_release": null,
               "gaps": null,
@@ -10895,11 +10919,11 @@
                 "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
                 "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v3.0."
               },
-              "record_count": 249,
-              "distinct_period_count": 249,
-              "populated_values": 249,
+              "record_count": 250,
+              "distinct_period_count": 250,
+              "populated_values": 250,
               "first_period": "2006-01-01",
-              "last_period": "2026-09-30",
+              "last_period": "2026-10-31",
               "first_release": null,
               "last_release": null,
               "gaps": null,
@@ -10937,11 +10961,11 @@
                 "url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
                 "attribution": "Source: Statistics Canada. Reproduced and distributed on an as is basis with the permission of Statistics Canada; adaptations by Finance Calendar are identified separately."
               },
-              "record_count": 249,
-              "distinct_period_count": 249,
-              "populated_values": 249,
+              "record_count": 250,
+              "distinct_period_count": 250,
+              "populated_values": 250,
               "first_period": "2006-01-01",
-              "last_period": "2026-09-30",
+              "last_period": "2026-10-31",
               "first_release": null,
               "last_release": null,
               "gaps": null,
@@ -11000,11 +11024,11 @@
                 "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
                 "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v3.0."
               },
-              "record_count": 249,
-              "distinct_period_count": 249,
-              "populated_values": 249,
+              "record_count": 250,
+              "distinct_period_count": 250,
+              "populated_values": 250,
               "first_period": "2006-01-01",
-              "last_period": "2026-09-30",
+              "last_period": "2026-10-31",
               "first_release": null,
               "last_release": null,
               "gaps": null,
@@ -11021,11 +11045,11 @@
                 "url": "https://creativecommons.org/licenses/by/4.0/",
                 "attribution": "Source: Australian Bureau of Statistics. Licensed under CC BY 4.0. Changes by Finance Calendar are identified separately."
               },
-              "record_count": 249,
-              "distinct_period_count": 249,
-              "populated_values": 249,
+              "record_count": 250,
+              "distinct_period_count": 250,
+              "populated_values": 250,
               "first_period": "2006-01-01",
-              "last_period": "2026-09-30",
+              "last_period": "2026-10-31",
               "first_release": null,
               "last_release": null,
               "gaps": null,
@@ -11099,12 +11123,12 @@
         },
         "release_metadata": {
           "endpoint": "/history/releases",
-          "metric_link_count": 402,
+          "metric_link_count": 405,
           "metric_count": 4,
           "unique_release_count": null,
           "release_dates": {
             "from": "2017-10-19",
-            "to": "2026-11-12"
+            "to": "2026-11-20"
           },
           "metrics": [
             {
@@ -11117,13 +11141,13 @@
                 "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
                 "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v3.0."
               },
-              "record_count": 91,
-              "distinct_period_count": 91,
+              "record_count": 92,
+              "distinct_period_count": 92,
               "populated_values": 0,
               "first_period": "2017-09-01",
-              "last_period": "2026-09-30",
+              "last_period": "2026-10-31",
               "first_release": "2017-10-19",
-              "last_release": "2026-10-23",
+              "last_release": "2026-11-20",
               "gaps": null,
               "expected_count": null,
               "gap_measurement_basis": "No authoritative complete release inventory or expected cadence has been asserted."
@@ -11159,13 +11183,13 @@
                 "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
                 "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v3.0."
               },
-              "record_count": 105,
-              "distinct_period_count": 105,
+              "record_count": 106,
+              "distinct_period_count": 106,
               "populated_values": 0,
               "first_period": "2018-01-01",
-              "last_period": "2026-09-30",
+              "last_period": "2026-10-31",
               "first_release": "2018-02-13",
-              "last_release": "2026-10-21",
+              "last_release": "2026-11-18",
               "gaps": null,
               "expected_count": null,
               "gap_measurement_basis": "No authoritative complete release inventory or expected cadence has been asserted."
@@ -11180,13 +11204,13 @@
                 "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
                 "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v3.0."
               },
-              "record_count": 105,
-              "distinct_period_count": 105,
+              "record_count": 106,
+              "distinct_period_count": 106,
               "populated_values": 0,
               "first_period": "2018-01-01",
-              "last_period": "2026-09-30",
+              "last_period": "2026-10-31",
               "first_release": "2018-02-13",
-              "last_release": "2026-10-21",
+              "last_release": "2026-11-18",
               "gaps": null,
               "expected_count": null,
               "gap_measurement_basis": "No authoritative complete release inventory or expected cadence has been asserted."
@@ -11202,17 +11226,17 @@
       },
       "source_editions_and_surveys": {
         "available": true,
-        "archive_revision": 403,
+        "archive_revision": 601,
         "coverage_endpoint": "/history/vintage-coverage",
         "source_editions": {
           "endpoint": "/history/editions",
-          "record_count": 137914,
+          "record_count": 138919,
           "metric_binding_count": 14,
           "source_count": 6,
           "verified_initial_records": 1600,
           "publication_dates": {
             "from": "2001-05-15",
-            "to": "2026-11-12"
+            "to": "2026-11-25"
           },
           "scopes": [
             {
@@ -11376,21 +11400,21 @@
                 "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
                 "attribution": "Source: Eurostat. Changes and calculations by Finance Calendar are identified separately."
               },
-              "record_count": 60885,
-              "distinct_reference_period_count": 414,
-              "source_edition_count": 290,
-              "populated_values": 60885,
+              "record_count": 61526,
+              "distinct_reference_period_count": 416,
+              "source_edition_count": 292,
+              "populated_values": 61526,
               "first_reference_period": "1992-02-01",
-              "last_reference_period": "2026-07-31",
+              "last_reference_period": "2026-09-30",
               "first_order_date": "2001-05-15",
-              "last_order_date": "2026-09-01",
+              "last_order_date": "2026-10-30",
               "first_publication_date": "2001-05-15",
-              "last_publication_date": "2026-09-01",
+              "last_publication_date": "2026-10-30",
               "first_issue_period": null,
               "last_issue_period": null,
               "verified_initial_records": 0,
               "verified_initial_reference_periods": 0,
-              "dated_publication_records": 60885,
+              "dated_publication_records": 61526,
               "coarse_publication_records": 0,
               "exact_availability_records": 0,
               "publisher_correction_records": 0,
@@ -11401,12 +11425,12 @@
               "unit": "%",
               "order_date_basis": "edition_publication_date",
               "stage_counts": {
-                "vintage_snapshot": 60885
+                "vintage_snapshot": 61526
               },
               "unknown_publication_records": 0,
               "unknown_publication_day_records": 0,
-              "unknown_availability_records": 60885,
-              "not_verified_initial_records": 60885,
+              "unknown_availability_records": 61526,
+              "not_verified_initial_records": 61526,
               "gaps": null,
               "expected_count": null,
               "gap_measurement_basis": "No complete source inventory or cadence is asserted.",
@@ -11476,21 +11500,21 @@
                 "url": "https://www.bea.gov/help/faq/145",
                 "attribution": "Source: U.S. Bureau of Economic Analysis. Finance Calendar is not endorsed or certified by BEA."
               },
-              "record_count": 1077,
+              "record_count": 1079,
               "distinct_reference_period_count": 99,
-              "source_edition_count": 293,
-              "populated_values": 1077,
+              "source_edition_count": 294,
+              "populated_values": 1079,
               "first_reference_period": "2002-01-01",
               "last_reference_period": "2026-09-30",
               "first_order_date": "2002-04-26",
-              "last_order_date": "2026-10-29",
+              "last_order_date": "2026-11-25",
               "first_publication_date": "2002-04-26",
-              "last_publication_date": "2026-10-29",
+              "last_publication_date": "2026-11-25",
               "first_issue_period": null,
               "last_issue_period": null,
               "verified_initial_records": 99,
               "verified_initial_reference_periods": 99,
-              "dated_publication_records": 1077,
+              "dated_publication_records": 1079,
               "coarse_publication_records": 0,
               "exact_availability_records": 0,
               "publisher_correction_records": 0,
@@ -11505,15 +11529,15 @@
                 "Final": 29,
                 "Initial": 2,
                 "Preliminary": 29,
-                "Revised": 784,
-                "Second": 67,
+                "Revised": 785,
+                "Second": 68,
                 "Third": 68,
                 "Updated": 1
               },
               "unknown_publication_records": 0,
               "unknown_publication_day_records": 0,
-              "unknown_availability_records": 1077,
-              "not_verified_initial_records": 978,
+              "unknown_availability_records": 1079,
+              "not_verified_initial_records": 980,
               "gaps": null,
               "expected_count": null,
               "gap_measurement_basis": "No complete source inventory or cadence is asserted.",
@@ -11734,21 +11758,21 @@
                 "url": "https://www.federalreserve.gov/disclaimer.htm",
                 "attribution": "Source: Board of Governors of the Federal Reserve System."
               },
-              "record_count": 250,
-              "distinct_reference_period_count": 250,
-              "source_edition_count": 249,
-              "populated_values": 250,
+              "record_count": 251,
+              "distinct_reference_period_count": 251,
+              "source_edition_count": 250,
+              "populated_values": 251,
               "first_reference_period": "2005-12-01",
-              "last_reference_period": "2026-09-30",
+              "last_reference_period": "2026-10-31",
               "first_order_date": "2006-01-17",
-              "last_order_date": "2026-10-16",
+              "last_order_date": "2026-11-17",
               "first_publication_date": "2006-01-17",
-              "last_publication_date": "2026-10-16",
+              "last_publication_date": "2026-11-17",
               "first_issue_period": null,
               "last_issue_period": null,
               "verified_initial_records": 0,
               "verified_initial_reference_periods": 0,
-              "dated_publication_records": 250,
+              "dated_publication_records": 251,
               "coarse_publication_records": 0,
               "exact_availability_records": 0,
               "publisher_correction_records": 0,
@@ -11759,12 +11783,12 @@
               "unit": "%",
               "order_date_basis": "edition_publication_date",
               "stage_counts": {
-                "Initial": 250
+                "Initial": 251
               },
               "unknown_publication_records": 0,
               "unknown_publication_day_records": 0,
-              "unknown_availability_records": 250,
-              "not_verified_initial_records": 250,
+              "unknown_availability_records": 251,
+              "not_verified_initial_records": 251,
               "gaps": null,
               "expected_count": null,
               "gap_measurement_basis": "No complete source inventory or cadence is asserted.",
@@ -11784,21 +11808,21 @@
                 "url": "https://www.bea.gov/help/faq/145",
                 "attribution": "Source: U.S. Bureau of Economic Analysis. Finance Calendar is not endorsed or certified by BEA."
               },
-              "record_count": 1077,
+              "record_count": 1079,
               "distinct_reference_period_count": 99,
-              "source_edition_count": 293,
-              "populated_values": 1077,
+              "source_edition_count": 294,
+              "populated_values": 1079,
               "first_reference_period": "2002-01-01",
               "last_reference_period": "2026-09-30",
               "first_order_date": "2002-04-26",
-              "last_order_date": "2026-10-29",
+              "last_order_date": "2026-11-25",
               "first_publication_date": "2002-04-26",
-              "last_publication_date": "2026-10-29",
+              "last_publication_date": "2026-11-25",
               "first_issue_period": null,
               "last_issue_period": null,
               "verified_initial_records": 99,
               "verified_initial_reference_periods": 99,
-              "dated_publication_records": 1077,
+              "dated_publication_records": 1079,
               "coarse_publication_records": 0,
               "exact_availability_records": 0,
               "publisher_correction_records": 0,
@@ -11813,15 +11837,15 @@
                 "Final": 29,
                 "Initial": 2,
                 "Preliminary": 29,
-                "Revised": 784,
-                "Second": 67,
+                "Revised": 785,
+                "Second": 68,
                 "Third": 68,
                 "Updated": 1
               },
               "unknown_publication_records": 0,
               "unknown_publication_day_records": 0,
-              "unknown_availability_records": 1077,
-              "not_verified_initial_records": 978,
+              "unknown_availability_records": 1079,
+              "not_verified_initial_records": 980,
               "gaps": null,
               "expected_count": null,
               "gap_measurement_basis": "No complete source inventory or cadence is asserted.",
@@ -11841,21 +11865,21 @@
                 "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
                 "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v3.0."
               },
-              "record_count": 38477,
-              "distinct_reference_period_count": 357,
-              "source_edition_count": 132,
-              "populated_values": 38477,
+              "record_count": 38835,
+              "distinct_reference_period_count": 358,
+              "source_edition_count": 133,
+              "populated_values": 38835,
               "first_reference_period": "1997-01-01",
-              "last_reference_period": "2026-09-30",
+              "last_reference_period": "2026-10-31",
               "first_order_date": "2015-10-13",
-              "last_order_date": "2026-10-21",
+              "last_order_date": "2026-11-18",
               "first_publication_date": "2015-10-13",
-              "last_publication_date": "2026-10-21",
+              "last_publication_date": "2026-11-18",
               "first_issue_period": null,
               "last_issue_period": null,
               "verified_initial_records": 0,
               "verified_initial_reference_periods": 0,
-              "dated_publication_records": 38477,
+              "dated_publication_records": 38835,
               "coarse_publication_records": 0,
               "exact_availability_records": 0,
               "publisher_correction_records": 0,
@@ -11866,12 +11890,12 @@
               "unit": "% y/y",
               "order_date_basis": "edition_publication_date",
               "stage_counts": {
-                "source_edition": 38477
+                "source_edition": 38835
               },
               "unknown_publication_records": 0,
               "unknown_publication_day_records": 0,
-              "unknown_availability_records": 38477,
-              "not_verified_initial_records": 38477,
+              "unknown_availability_records": 38835,
+              "not_verified_initial_records": 38835,
               "gaps": null,
               "expected_count": null,
               "gap_measurement_basis": "No complete source inventory or cadence is asserted.",
@@ -11891,21 +11915,21 @@
                 "url": "https://www.federalreserve.gov/disclaimer.htm",
                 "attribution": "Source: Board of Governors of the Federal Reserve System."
               },
-              "record_count": 250,
-              "distinct_reference_period_count": 250,
-              "source_edition_count": 249,
-              "populated_values": 250,
+              "record_count": 251,
+              "distinct_reference_period_count": 251,
+              "source_edition_count": 250,
+              "populated_values": 251,
               "first_reference_period": "2005-12-01",
-              "last_reference_period": "2026-09-30",
+              "last_reference_period": "2026-10-31",
               "first_order_date": "2006-01-17",
-              "last_order_date": "2026-10-16",
+              "last_order_date": "2026-11-17",
               "first_publication_date": "2006-01-17",
-              "last_publication_date": "2026-10-16",
+              "last_publication_date": "2026-11-17",
               "first_issue_period": null,
               "last_issue_period": null,
               "verified_initial_records": 0,
               "verified_initial_reference_periods": 0,
-              "dated_publication_records": 250,
+              "dated_publication_records": 251,
               "coarse_publication_records": 0,
               "exact_availability_records": 0,
               "publisher_correction_records": 0,
@@ -11916,12 +11940,12 @@
               "unit": "% m/m",
               "order_date_basis": "edition_publication_date",
               "stage_counts": {
-                "Initial": 250
+                "Initial": 251
               },
               "unknown_publication_records": 0,
               "unknown_publication_day_records": 0,
-              "unknown_availability_records": 250,
-              "not_verified_initial_records": 250,
+              "unknown_availability_records": 251,
+              "not_verified_initial_records": 251,
               "gaps": null,
               "expected_count": null,
               "gap_measurement_basis": "No complete source inventory or cadence is asserted.",
@@ -16404,7 +16428,7 @@
           ]
         },
         "exact_public_availability_records": 0,
-        "unknown_public_availability_records": 141892,
+        "unknown_public_availability_records": 142897,
         "complete_original_release_archive": false,
         "complete_point_in_time_archive": false,
         "as_of_basis": "fc_evidence_commit_observed_bound",
@@ -16435,17 +16459,62 @@
         "unlimited": true
       }
     },
-    "data_scope_summary": "Starter, Build and Scale include release forecasts for 60 headline measures across 10 economies, provider consensus across 12 selected US headline series, and source-backed actual and prior values where recorded, including official observations on supported non-US series such as UK CPI, monthly GDP and retail sales. Availability and reporting periods follow the evidence for each release. The new official archive includes 1 year with Starter, 10 years with Build and all available history with Scale. Available dates vary by measure. These archive limits are separate from existing release history and curated datasets.",
+    "data_scope_summary": "Starter, Build and Scale include consensus for 60 measures across 10 economies, recorded before each release and frozen at release time; previous figures and results for major releases across 10 economies; and a year of history for US headline releases. Availability and reporting periods follow the evidence for each release. The new official archive includes 1 year with Starter, 10 years with Build and all available history with Scale. Available dates vary by measure. These archive limits are separate from existing release history and curated datasets.",
     "package_faq": [
       {
         "question": "Is there an ongoing free economic calendar API?",
-        "answer": "Yes. Free Developer provides 100 successful schedule JSON responses per UTC calendar month, up to 10 per UTC day, with one key issued after approval of your request (allow up to 168 hours for review). Use /calendar and /today for economic-release and central-bank schedules from UTC today through today+6, with country/impact filters, bounded date narrowing and up to 20 records per response. The allowance renews monthly; no card, fixed expiry or automatic paid subscription. Figures, history, wider dates/routes, CSV/ICS, hosted MCP, Data explorer and webhooks require a paid plan. Personal and customer-facing projects are allowed within these limits and applicable source terms. Starter adds forecasts across 10 economies, source-backed results and history and paid integration tools."
+        "answer": "Yes. Free Developer provides 100 successful schedule JSON responses per UTC calendar month, up to 10 per UTC day, with one key issued after approval of your request (allow up to 7 days for review). Use /calendar and /today for economic-release and central-bank schedules from UTC today through today+6, with country/impact filters, bounded date narrowing and up to 20 records per response. Impact ratings and the impact filter are included on every plan, Free Developer included. The allowance renews monthly; no card, fixed expiry or automatic paid subscription. Figures, history, wider dates/routes, CSV/ICS, hosted MCP, Data explorer and webhooks require a paid plan. Choose Build or Scale to show Finance Calendar data to users of your app, website or service. Free Developer and Starter cover personal use, internal tools and private development. Existing grants continue under their agreed terms. Starter adds consensus across 10 economies, results and history and paid integration tools."
       },
       {
         "question": "Does Starter include international forecasts and numerical data?",
-        "answer": "Starter, Build and Scale include release forecasts for 60 headline measures across 10 economies, provider consensus across 12 selected US headline series, and source-backed actual and prior values where recorded, including official observations on supported non-US series such as UK CPI, monthly GDP and retail sales. Availability and reporting periods follow the evidence for each release. The new official archive includes 1 year with Starter, 10 years with Build and all available history with Scale. Available dates vary by measure. These archive limits are separate from existing release history and curated datasets. These paid capabilities include customer-facing apps within the plan allowances, attribution and applicable source terms."
+        "answer": "Starter, Build and Scale include consensus for 60 measures across 10 economies, recorded before each release and frozen at release time; previous figures and results for major releases across 10 economies; and a year of history for US headline releases. Availability and reporting periods follow the evidence for each release. The new official archive includes 1 year with Starter, 10 years with Build and all available history with Scale. Available dates vary by measure. These archive limits are separate from existing release history and curated datasets. Choose Build or Scale to show Finance Calendar data to users of your app, website or service. Free Developer and Starter cover personal use, internal tools and private development. Existing grants continue under their agreed terms."
       }
     ],
+    "customer_facing_minimum_plan": "build",
+    "agent_handoff": {
+      "description": "Prepare a next US CPI query for an account owner. The owner signs in with a verified email, links the setup to their account, then opens Stripe to review payment.",
+      "guide_url": "https://www.financecalendar.com/api/sample/#agent-owner-checkout",
+      "paid_plan_required": true,
+      "available_plan_intervals": {
+        "starter": [
+          "month",
+          "year"
+        ],
+        "build": [
+          "month",
+          "year"
+        ],
+        "scale": [
+          "month",
+          "year"
+        ]
+      },
+      "setup": {
+        "method": "POST",
+        "url": "https://www.financecalendar.com/wp-json/fc-handoff/v1/setup",
+        "api_key_required": false,
+        "next_action": "share_owner_url",
+        "request_example": {
+          "recipe": "next-us-cpi",
+          "client": "rest",
+          "plan": "starter",
+          "billing_interval": "month"
+        }
+      },
+      "status": {
+        "method": "GET",
+        "url": "https://www.financecalendar.com/wp-json/fc-handoff/v1/status",
+        "token_header": "X-FC-Handoff-Token",
+        "next_actions": {
+          "owner_required": "share_owner_url",
+          "payment_pending": "wait_for_payment",
+          "billing_review": "check_billing",
+          "plan_mismatch": "check_plan",
+          "ready": "connect_and_query"
+        }
+      },
+      "instructions": "Share only owner_url. Keep status_token private, and poll status_url no sooner than poll_after_seconds until expires_at. On ready, use resume to connect with an account API key or supported MCP sign-in and make the first query."
+    },
     "plan_comparison": {
       "columns": {
         "free_developer": "Free Developer",
@@ -16459,7 +16528,7 @@
         "tools": "Tools",
         "use": "Use"
       },
-      "recommended_plan": "starter",
+      "recommended_plan": "build",
       "actions": {
         "free_developer": {
           "label": "Create Free Developer account",
@@ -16657,7 +16726,7 @@
           "id": "categories",
           "group": "data",
           "feature": "Calendar categories",
-          "note": "Paid categories include central bank speeches, exchange holidays and selected crypto events.",
+          "note": "Paid categories include central bank speeches, exchange holidays and market status.",
           "values": {
             "free_developer": "Economic releases; and central banks",
             "starter": "All categories",
@@ -16688,10 +16757,44 @@
           }
         },
         {
+          "id": "impact",
+          "group": "data",
+          "feature": "Impact ratings and impact filter",
+          "note": "High, medium and low impact on every release, with the impact filter, on every plan including Free Developer.",
+          "values": {
+            "free_developer": "Yes",
+            "starter": "Yes",
+            "build": "Yes",
+            "scale": "Yes"
+          },
+          "cells": {
+            "free_developer": {
+              "label": "Yes",
+              "detail": "",
+              "included": true
+            },
+            "starter": {
+              "label": "Yes",
+              "detail": "",
+              "included": true
+            },
+            "build": {
+              "label": "Yes",
+              "detail": "",
+              "included": true
+            },
+            "scale": {
+              "label": "Yes",
+              "detail": "",
+              "included": true
+            }
+          }
+        },
+        {
           "id": "forecasts",
           "group": "data",
-          "feature": "Release forecasts",
-          "note": "Forecast coverage maps 60 headline measures across 10 economies. A forecast appears when a matched pre-release value is available; coverage varies by release.",
+          "feature": "Consensus across 10 economies",
+          "note": "Consensus coverage maps 60 measures across the US, UK, euro area, Germany, Canada, Australia, New Zealand, Japan, Switzerland and China. A figure typically appears in the week before a release and is frozen at release time.",
           "values": {
             "free_developer": "No",
             "starter": "Yes",
@@ -16724,8 +16827,8 @@
         {
           "id": "figures",
           "group": "data",
-          "feature": "Consensus, prior and actual",
-          "note": "Schedule rows mark figures available on paid plans. Recorded figures vary by series and release; missing values stay null.",
+          "feature": "Consensus, previous and result",
+          "note": "Schedule rows mark figures available on paid plans. Consensus, previous figures and results for major releases across 10 economies, with a year of history for US headline releases.",
           "values": {
             "free_developer": "No",
             "starter": "Yes",
@@ -16793,7 +16896,7 @@
           "id": "official_history",
           "group": "data",
           "feature": "Official observation archive",
-          "note": "Plan windows use rolling UTC calendar years. Check each measure’s stored and accessible dates; source coverage varies. Existing release history and curated datasets are separate.",
+          "note": "Plan windows use rolling UTC calendar years. Each measure lists its stored and accessible dates. Existing release history and curated datasets are separate.",
           "values": {
             "free_developer": "No",
             "starter": "1 year",
@@ -16844,6 +16947,74 @@
               "label": "Yes",
               "detail": "",
               "included": true
+            },
+            "build": {
+              "label": "Yes",
+              "detail": "",
+              "included": true
+            },
+            "scale": {
+              "label": "Yes",
+              "detail": "",
+              "included": true
+            }
+          }
+        },
+        {
+          "id": "news_window",
+          "group": "tools",
+          "feature": "News window",
+          "note": "Build and Scale answer blocked, clear or unknown for a pair and window in one request.",
+          "values": {
+            "free_developer": "No",
+            "starter": "No",
+            "build": "Yes",
+            "scale": "Yes"
+          },
+          "cells": {
+            "free_developer": {
+              "label": "No",
+              "detail": "",
+              "included": false
+            },
+            "starter": {
+              "label": "No",
+              "detail": "",
+              "included": false
+            },
+            "build": {
+              "label": "Yes",
+              "detail": "",
+              "included": true
+            },
+            "scale": {
+              "label": "Yes",
+              "detail": "",
+              "included": true
+            }
+          }
+        },
+        {
+          "id": "currency_holidays",
+          "group": "tools",
+          "feature": "Market closures by currency",
+          "note": "Build and Scale group exchange and bond-market closures by currency, with whether there is a closure today.",
+          "values": {
+            "free_developer": "No",
+            "starter": "No",
+            "build": "Yes",
+            "scale": "Yes"
+          },
+          "cells": {
+            "free_developer": {
+              "label": "No",
+              "detail": "",
+              "included": false
+            },
+            "starter": {
+              "label": "No",
+              "detail": "",
+              "included": false
             },
             "build": {
               "label": "Yes",
@@ -16997,23 +17168,23 @@
           "id": "customer_apps",
           "group": "use",
           "feature": "Customer-facing apps",
-          "note": "Personal and customer-facing products are allowed within each plan’s scope, request limits and applicable source terms. Retain Finance Calendar attribution and publisher credits.",
+          "note": "Choose Build or Scale to show Finance Calendar data to users of your app, website or service. Free Developer and Starter cover personal use, internal tools and private development. Existing grants continue under their agreed terms. Retain Finance Calendar attribution and publisher credits.",
           "values": {
-            "free_developer": "Yes",
-            "starter": "Yes",
+            "free_developer": "No",
+            "starter": "No",
             "build": "Yes",
             "scale": "Yes"
           },
           "cells": {
             "free_developer": {
-              "label": "Yes",
+              "label": "No",
               "detail": "",
-              "included": true
+              "included": false
             },
             "starter": {
-              "label": "Yes",
+              "label": "No",
               "detail": "",
-              "included": true
+              "included": false
             },
             "build": {
               "label": "Yes",
