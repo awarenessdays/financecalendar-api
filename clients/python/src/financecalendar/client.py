@@ -10,7 +10,7 @@ from urllib.parse import quote
 
 import httpx
 
-__version__ = "0.1.9"
+__version__ = "0.1.10"
 
 DEFAULT_BASE = "https://www.financecalendar.com/wp-json/fc/v1"
 USER_AGENT = f"financecalendar-python/{__version__}"
