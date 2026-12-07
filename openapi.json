@@ -10455,7 +10455,6 @@
       "card_required": false,
       "automatic_charge": false,
       "review_required": true,
-      "review_hours": 168,
       "licence": {
         "version": "2026-11-23",
         "effective_at": "2026-11-23T17:26:21+00:00",

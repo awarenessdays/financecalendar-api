@@ -35,13 +35,13 @@ def test_asset_passthrough_every_client_workflow(client, recorder, method, args,
         assert data["events"][1]["source_license"]["adapted"] is True
 
 
-def test_crypto_calendar_is_retired_and_makes_no_request(client, recorder):
-    before = len(recorder.requests) if hasattr(recorder, "requests") else None
-    with pytest.warns(DeprecationWarning):
-        data = client.crypto_calendar(asset=["ethereum", "bitcoin"])
-    assert data == {"events": [], "count": 0, "total": 0}
-    if before is not None:
-        assert len(recorder.requests) == before
+def test_crypto_calendar_requests_the_crypto_category(client, recorder):
+    data = client.crypto_calendar(asset="ethereum")
+    assert recorder.last.url.path.endswith("/calendar")
+    assert recorder.last.url.params["category"] == "crypto"
+    assert recorder.last.url.params["asset"] == "ethereum"
+    assert "events" in data
+
 
 
 def test_iter_calendar_preserves_asset_filters_and_deduplicates_overlapping_windows():
