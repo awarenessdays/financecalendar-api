@@ -13,8 +13,8 @@ from conftest import Recorder, load, FIXTURE_KEY
 
 
 def test_version():
-    assert __version__ == "0.1.10"
-    assert USER_AGENT == "financecalendar-python/0.1.10"
+    assert __version__ == "0.1.11"
+    assert USER_AGENT == "financecalendar-python/0.1.11"
 
 
 # -- construction and env defaults -------------------------------------------

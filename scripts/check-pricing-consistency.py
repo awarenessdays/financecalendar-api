@@ -35,7 +35,7 @@ def validate_offer(offer, *, live=False):
     assert free['max_records_per_response'] == 20 and free['active_key_limit'] == 1
     assert free['allowed_routes'] == ['/fc/v1/calendar', '/fc/v1/today']
     assert free['ongoing'] is True and free['card_required'] is False and free['automatic_charge'] is False
-    assert free['api_key_required'] is True and free['review_required'] is True and free['review_hours'] == 168
+    assert free['api_key_required'] is True and free['review_required'] is True and 'review_hours' not in free
     assert offer['evaluation'] == {'available': False, 'retained_participants_honored': True}
     assert offer['sample']['max_records'] == 3 and offer['sample']['filtering'] is False and offer['sample']['pagination'] is False
     for key, (daily, monthly) in PLAN_LIMITS.items():

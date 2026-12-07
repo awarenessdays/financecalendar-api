@@ -8100,8 +8100,7 @@
         "renewable": true,
         "card_required": false,
         "automatic_charge": false,
-        "review_required": true,
-        "review_hours": 168
+        "review_required": true
       },
       "plans": {
         "starter": {
